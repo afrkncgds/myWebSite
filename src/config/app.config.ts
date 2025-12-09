@@ -4,17 +4,17 @@
 
 export const APP_CONFIG = {
     name: "Ayhan Furkan Çağdaş",
-    title: "Portfolio",
-    description: "Mid level full-stack developer and project manager assistant",
+    title: "Software Developer",
+    description: "Frontend ağırlıklı full-stack developer, ekip ve teslimat deneyimiyle",
     author: "Ayhan Furkan Çağdaş",
     contact: {
         email: "frkncagdas@gmail.com",
         phone: "+905419189671",
-        location: "İstanbul/Kadıköy",
+        location: "Kadıköy, İstanbul",
     },
     social: {
-        github: "https://github.com/kullaniciadiniz",
-        linkedin: "https://linkedin.com/in/kullaniciadiniz",
-        website: "https://www.kisiselwebsiteniz.com",
+        github: "https://github.com/afrkncgds",
+        linkedin: "https://linkedin.com/in/furkan-cagdas-41058292",
+        website: "https://ayhanfurkancagdas.dev",
     },
 } as const;

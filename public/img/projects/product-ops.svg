@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="grad2" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f0c29"/>
+      <stop offset="1" stop-color="#302b63"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff8a00"/>
+      <stop offset="1" stop-color="#e52e71"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="32" fill="url(#grad2)"/>
+  <g opacity="0.16">
+    <rect x="90" y="120" width="320" height="160" rx="18" stroke="#ff8a00" stroke-width="6" fill="none"/>
+    <rect x="430" y="170" width="320" height="160" rx="18" stroke="#e52e71" stroke-width="6" fill="none"/>
+    <rect x="770" y="220" width="320" height="160" rx="18" stroke="#ff8a00" stroke-width="6" fill="none"/>
+  </g>
+  <rect x="110" y="140" width="980" height="440" rx="28" fill="#19162f" stroke="#262347" stroke-width="3"/>
+  <rect x="150" y="200" width="430" height="60" rx="14" fill="#262347"/>
+  <rect x="150" y="280" width="320" height="28" rx="10" fill="#ff8a00" opacity="0.75"/>
+  <rect x="150" y="320" width="240" height="22" rx="10" fill="#e52e71" opacity="0.65"/>
+  <rect x="150" y="360" width="280" height="22" rx="10" fill="#7a6cff" opacity="0.55"/>
+  <rect x="650" y="200" width="360" height="320" rx="22" fill="#262347" stroke="#2f2b54"/>
+  <rect x="650" y="540" width="360" height="40" rx="12" fill="#ff8a00" opacity="0.4"/>
+  <text x="170" y="240" fill="#f8f7ff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="36" font-weight="700">Product Ops Portal</text>
+  <text x="170" y="304" fill="#ffdcb1" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="20" font-weight="600">OKR + Roadmap + Feature Flags</text>
+  <text x="680" y="260" fill="#ffb347" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="72" font-weight="700">+22%</text>
+  <text x="680" y="320" fill="#c7c2ff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="24" font-weight="600">Ship velocity</text>
+  <text x="680" y="380" fill="#e5d9ff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="20" font-weight="500">Weekly reporting automated</text>
+</svg>

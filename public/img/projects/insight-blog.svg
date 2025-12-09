@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="grad4" x1="0" y1="0" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a0f2e"/>
+      <stop offset="1" stop-color="#0e0a1a"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9b6bff"/>
+      <stop offset="1" stop-color="#6ad3ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="32" fill="url(#grad4)"/>
+  <g opacity="0.2">
+    <rect x="120" y="140" width="280" height="140" rx="18" stroke="#9b6bff" stroke-width="7" fill="none"/>
+    <rect x="520" y="200" width="320" height="140" rx="18" stroke="#6ad3ff" stroke-width="7" fill="none"/>
+    <rect x="880" y="260" width="220" height="140" rx="18" stroke="#9b6bff" stroke-width="7" fill="none"/>
+  </g>
+  <rect x="100" y="140" width="1000" height="440" rx="30" fill="#140c26" stroke="#211438" stroke-width="3"/>
+  <rect x="140" y="200" width="460" height="60" rx="16" fill="#211438"/>
+  <rect x="140" y="280" width="360" height="28" rx="10" fill="#9b6bff" opacity="0.8"/>
+  <rect x="140" y="324" width="310" height="22" rx="10" fill="#6ad3ff" opacity="0.6"/>
+  <rect x="140" y="364" width="280" height="20" rx="10" fill="#9b6bff" opacity="0.45"/>
+  <rect x="660" y="200" width="380" height="320" rx="22" fill="#211438" stroke="#2e1f4b"/>
+  <rect x="660" y="540" width="380" height="40" rx="12" fill="#6ad3ff" opacity="0.35"/>
+  <text x="160" y="240" fill="#f6f0ff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="36" font-weight="700">Insight Blog Engine</text>
+  <text x="160" y="302" fill="#d9c7ff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="20" font-weight="600">SEO-first / MDX / role-based publishing</text>
+  <text x="690" y="260" fill="#9b6bff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="68" font-weight="700">+28%</text>
+  <text x="690" y="318" fill="#c6dfff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="24" font-weight="600">Organic traffic</text>
+  <text x="690" y="368" fill="#c8b5ff" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="20" font-weight="500">Automated metadata &amp; reports</text>
+</svg>

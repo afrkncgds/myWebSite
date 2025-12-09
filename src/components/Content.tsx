@@ -14,14 +14,19 @@ interface ContentProps {
 const Content: React.FC<ContentProps> = memo(({ activePage, onChangePage }) => {
 
     const pageContentMap: Record<PageId, React.ReactNode> = useMemo(() => ({
-        // 2. DÜZELTME: Artık dummy fonksiyon yerine gerçek prop'u geçiyoruz
         about: <About onChangePage={onChangePage} />,
         projects: <Projects />,
         skills: <Skills />,
         contact: <Contact />,
-
-        // 3. DÜZELTME: useMemo'nun bu fonksiyonu tanıması için dependency array'e ekleyin
     }), [onChangePage]);
+
+    const pageDirections: Record<PageId, "top" | "right" | "left" | "bottom"> = {
+        about: "top",
+        projects: "right",
+        skills: "left",
+        contact: "bottom",
+    };
+    const direction = pageDirections[activePage] ?? "top";
 
     return (
         <div className="content-wrapper" style={{ flex: 1, overflow: "hidden" }}>
@@ -32,6 +37,7 @@ const Content: React.FC<ContentProps> = memo(({ activePage, onChangePage }) => {
                     initial="initial"
                     animate="animate"
                     exit="exit"
+                    custom={direction}
                     transition={PAGE_TRANSITION}
                     className="content-container"
                     style={{ willChange: "transform, opacity" }}

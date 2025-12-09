@@ -1,10 +1,11 @@
 .header {
-  background: #1f1f1f;
+  background: var(--gradient-header);
   width: 100%;
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .header-content {
@@ -25,6 +26,7 @@
   height: 40px;
   border-radius: 50%;
   object-fit: cover;
+  border: 2px solid var(--color-border-strong);
 }
 
 .header-title {

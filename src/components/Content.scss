@@ -1,14 +1,24 @@
 // Common title styles for all pages
 .section {
   .title-item {
-    padding: 24px 0;
-    margin: 24px 0;
-    border-bottom: 1px solid #d5d5d5;
-    
+    padding: 16px 0 18px;
+    margin: 18px 0 22px;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
     h1 {
-      font-size: 36px;
+      font-size: 32px;
       font-weight: 700;
-      color: #fff;
+      color: var(--color-text);
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+
+    .section-sub {
+      color: var(--color-muted);
+      font-size: 15px;
       margin: 0;
     }
   }
@@ -16,11 +26,15 @@
   // Mobil
   @media (max-width: 768px) {
     .title-item {
-      padding: 16px 0;
-      margin: 16px 0;
+      padding: 12px 0 14px;
+      margin: 14px 0 18px;
       
       h1 {
-        font-size: 28px;
+        font-size: 26px;
+      }
+
+      .section-sub {
+        font-size: 14px;
       }
     }
   }

@@ -1,6 +1,8 @@
 import React, { memo, useCallback } from "react";
 import type { MenuItem } from "../types/MenuItem";
 import type { SidebarProps, PageId } from "../types/common.types";
+import { APP_CONFIG } from "../config/app.config";
+import TitleSlider from "./layout/TitleSlider";
 import "./Sidebar.scss";
 
 const menuItems: MenuItem[] = [
@@ -21,13 +23,13 @@ const Sidebar: React.FC<SidebarProps> = memo(({
         onClose?.();
     }, [onChangePage, onClose]);
 
+    const { contact, social, name } = APP_CONFIG;
+
     return (
         <>
-            {/* Backdrop - sadece mobilde */}
             {isMobileOpen && <div className="sidebar-backdrop" onClick={onClose} />}
             
             <aside className={`sidebar ${isMobileOpen ? "mobile-open" : ""}`}>
-                {/* Mobil kapatma butonu */}
                 {isMobileOpen && onClose && (
                     <button className="sidebar-close" onClick={onClose} aria-label="Kapat">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -45,7 +47,10 @@ const Sidebar: React.FC<SidebarProps> = memo(({
                         />
                     </div>
                     <div className="aside-name">
-                        <h2>Ayhan Furkan ÇAĞDAŞ</h2>
+                        <h2>{name}</h2>
+                        <div className="aside-title">
+                            <TitleSlider />
+                        </div>
                     </div>
                 </div>
 
@@ -61,20 +66,27 @@ const Sidebar: React.FC<SidebarProps> = memo(({
                     ))}
                 </ul>
                 <div className="aside-bottom">
+                    <div className="aside-contact">
+                        <span>{contact.location}</span>
+                        <a href={`mailto:${contact.email}`}>{contact.email}</a>
+                    </div>
                     <div className="aside-links">
-                        <a href="https://github.com/kullaniciadiniz" target="_blank" rel="noopener noreferrer"
+                        <a href={social.github} target="_blank" rel="noopener noreferrer"
                            className="aside-link">
                             GitHub
                         </a>
-                        <a href="https://linkedin.com/in/kullaniciadiniz" target="_blank" rel="noopener noreferrer"
+                        <a href={social.linkedin} target="_blank" rel="noopener noreferrer"
                            className="aside-link">
                             LinkedIn
                         </a>
-                        <a href="https://www.kisiselwebsiteniz.com" target="_blank" rel="noopener noreferrer"
+                        <a href={social.website} target="_blank" rel="noopener noreferrer"
                            className="aside-link">
                             Web Sitem
                         </a>
                     </div>
+                    <a href="/files/ayhan_furkan-cagdas_cv.pdf" className="aside-cta" download>
+                        CV'yi indir
+                    </a>
                     <div className="aside-copy">
                         &copy; {new Date().getFullYear()} Tüm hakları saklıdır.
                     </div>

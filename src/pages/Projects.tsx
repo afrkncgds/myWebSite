@@ -10,6 +10,7 @@ const Projects: React.FC = memo(() => {
             <section className="section projects" aria-label="Projects section">
                 <div className="title-item">
                     <h1>Projeler</h1>
+                    <p className="section-sub">Aktif çalıştığım ve geliştirdiğim projeler</p>
                 </div>
                 <div className="projects-grid" role="list">
                     {PROJECTS.map((project) => (
