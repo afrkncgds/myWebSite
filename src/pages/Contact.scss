@@ -35,7 +35,8 @@
 
 .cta-text {
   margin: 0 0 14px;
-  color: var(--color-muted);
+  color: var(--color-text);
+  font-weight: 500;
   line-height: 1.5;
 }
 
@@ -93,7 +94,7 @@
   background: var(--gradient-card);
   border-radius: 14px;
   padding: 16px;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
   text-decoration: none;
 

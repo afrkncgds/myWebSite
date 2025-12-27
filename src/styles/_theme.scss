@@ -1,22 +1,22 @@
 // Unified color and gradient palette
-$color-bg: #050915;
-$color-surface: #0a1224;
-$color-panel: #0e162b;
-$color-card: #111c36;
-$color-border: rgba(255, 255, 255, 0.06);
-$color-border-strong: rgba(124, 248, 217, 0.35);
-$color-text: #e9eef7;
-$color-muted: #9fb3d2;
-$color-accent: #7cf8d9;
-$color-accent-2: #5aa8ff;
+$color-bg: #040814;
+$color-surface: #0a1122;
+$color-panel: #0d162c;
+$color-card: #101b34;
+$color-border: rgba(255, 255, 255, 0.08);
+$color-border-strong: rgba(163, 247, 199, 0.5);
+$color-text: #f1f5ff;
+$color-muted: #c2cee3;
+$color-accent: #9cf7c7;
+$color-accent-2: #8ab8ff;
 
-$gradient-app: linear-gradient(135deg, #050915 0%, #081026 35%, #0c172f 100%);
-$gradient-surface: linear-gradient(180deg, rgba(19, 29, 58, 0.92), rgba(10, 14, 26, 0.96));
-$gradient-card: linear-gradient(180deg, rgba(23, 34, 63, 0.94), rgba(12, 18, 36, 0.96));
-$gradient-header: linear-gradient(90deg, #0d1732, #112a55);
-$gradient-sidebar: linear-gradient(180deg, #0d1732, #0a1025);
-$gradient-accent: linear-gradient(90deg, #7cf8d9, #5aa8ff);
-$gradient-chip: linear-gradient(135deg, rgba(124, 248, 217, 0.12), rgba(90, 168, 255, 0.12));
+$gradient-app: linear-gradient(135deg, #050915 0%, #0a1326 45%, #0c1933 100%);
+$gradient-surface: linear-gradient(180deg, rgba(12, 22, 42, 0.95), rgba(7, 10, 22, 0.98));
+$gradient-card: linear-gradient(180deg, rgba(13, 23, 43, 0.92), rgba(9, 13, 26, 0.96));
+$gradient-header: linear-gradient(90deg, #0b152c, #0d2145);
+$gradient-sidebar: linear-gradient(180deg, #0b152c, #0a1127);
+$gradient-accent: linear-gradient(120deg, rgba(156, 247, 199, 0.85), rgba(138, 184, 255, 0.8));
+$gradient-chip: linear-gradient(135deg, rgba(156, 247, 199, 0.12), rgba(138, 184, 255, 0.12));
 
 :root {
   --color-bg: #{$color-bg};

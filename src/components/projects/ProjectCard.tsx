@@ -21,6 +21,7 @@ const ProjectCard: React.FC<ProjectCardProps> = memo(({ project }) => {
                         alt={project.title}
                         className="project-image"
                         loading="lazy"
+                        decoding="async"
                     />
                     {project.link && (
                         <div className="project-image-overlay">

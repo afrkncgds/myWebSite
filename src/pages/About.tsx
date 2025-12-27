@@ -75,7 +75,7 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
             <section className="about-hero">
                 <div className="hero-top">
                     <div className="hero-avatar">
-                        <img src="/img/cv-foto.png" alt="Ayhan Furkan Çağdaş" loading="lazy" />
+                        <img src="/img/cv-foto.png" alt="Ayhan Furkan Çağdaş" loading="lazy" decoding="async" />
                     </div>
                     <div className="hero-heading">
                         <div className="badge">Software Developer</div>

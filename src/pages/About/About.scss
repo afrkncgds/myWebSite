@@ -1,18 +1,18 @@
 .about-root {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 26px;
   color: var(--color-text);
   position: relative;
 }
 
 .about-card {
   background: var(--gradient-card);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: 20px;
   padding: 20px;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
   position: relative;
   overflow: hidden;
 
@@ -56,11 +56,11 @@
   flex-direction: column;
   gap: 14px;
   background: var(--gradient-card);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: 24px;
   padding: 22px;
-  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
 }
 
 .hero-top {
@@ -92,7 +92,7 @@
 
   h1 {
     margin: 0;
-    font-size: 28px;
+    font-size: 30px;
     letter-spacing: -0.01em;
   }
 }
@@ -121,8 +121,9 @@
 }
 
 .hero-subtitle {
-  color: var(--color-muted);
-  line-height: 1.6;
+  color: var(--color-text);
+  line-height: 1.7;
+  font-weight: 500;
   margin: 0;
   max-width: 760px;
 }
@@ -131,12 +132,13 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  color: var(--color-muted);
+  color: var(--color-text);
   font-size: 14px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--color-border);
-  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--color-border-strong);
+  padding: 10px 12px;
   border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
 }
 
 .hero-actions {
@@ -147,29 +149,31 @@
 }
 
 .btn {
-  padding: 10px 16px;
+  padding: 10px 14px;
   border-radius: 12px;
   font-weight: 700;
   cursor: pointer;
   text-decoration: none;
-  border: 1px solid transparent;
+  border: 1px solid var(--color-border-strong);
   transition: all 0.2s ease;
   color: var(--color-text);
+  background: rgba(255, 255, 255, 0.02);
 
   &.primary {
-    background: var(--gradient-accent);
-    color: #050915;
-    border: none;
+    background: rgba(156, 247, 199, 0.12);
+    color: var(--color-text);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
   }
 
   &.ghost {
-    border: 1px solid var(--color-border);
-    background: transparent;
+    border-color: var(--color-border);
+    background: rgba(255, 255, 255, 0.01);
   }
 
   &:hover {
     transform: translateY(-1px);
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    border-color: var(--color-border-strong);
+    color: var(--color-text);
   }
 }
 
@@ -183,9 +187,10 @@
   padding: 8px 12px;
   background: rgba(255, 255, 255, 0.04);
   border-radius: 999px;
-  border: 1px solid var(--color-border);
-  color: var(--color-muted);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text);
   font-size: 13px;
+  font-weight: 600;
 }
 
 .about-grid {
@@ -199,8 +204,9 @@
   padding-left: 20px;
   margin: 0 0 16px 0;
   display: grid;
-  gap: 8px;
+  gap: 10px;
   color: var(--color-text);
+  line-height: 1.6;
 }
 
 .contact-inline {
@@ -237,7 +243,7 @@
   .highlight-value {
     font-size: 18px;
     font-weight: 700;
-    color: var(--color-accent);
+    color: var(--color-text);
   }
 
   p {
@@ -267,7 +273,7 @@
 
 .work-card {
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: 14px;
   padding: 12px;
   display: flex;
@@ -282,9 +288,10 @@
 
   .work-detail {
     margin: 0;
-    color: var(--color-muted);
+    color: var(--color-text);
     font-size: 14px;
     line-height: 1.45;
+    font-weight: 500;
   }
 
   .work-tech {
@@ -304,7 +311,7 @@
   background: rgba(255, 255, 255, 0.03);
   border-radius: 12px;
   padding: 12px;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
 
   h4 {
     margin: 0;
@@ -334,7 +341,7 @@
 
   .period {
     color: var(--color-accent);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 13px;
   }
 }

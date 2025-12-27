@@ -44,6 +44,8 @@ const Sidebar: React.FC<SidebarProps> = memo(({
                         <img
                             src="/img/cv-foto.png"
                             alt="Profil"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </div>
                     <div className="aside-name">
