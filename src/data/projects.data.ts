@@ -3,6 +3,33 @@ import type {Project} from "../types";
 export const PROJECTS: Project[] = [
     {
         id: 1,
+        title: "Kartela | Karo Yapılandırıcı",
+        description: "Desen, ebat, renk ve derz seçimiyle canlı SVG önizleme; fire payı ve kutu adediyle otomatik teklif. Tasarım URL ile paylaşılabiliyor, renk kartelasında filtre ve favoriler var.",
+        technologies: ["React", "TypeScript", "SCSS", "SVG"],
+        image: "/img/projects/kartela.jpg",
+        link: "",
+        github: "https://github.com/afrkncgds/kartela",
+    },
+    {
+        id: 2,
+        title: "StoreDesk | Mağaza Operasyon Paneli",
+        description: "Ciro, sepet ortalaması ve dönüşüm KPI'ları, hedef çizgili günlük ciro grafiği, kritik stok ve sipariş listesi, kuralları kontrol eden haftalık vardiya planı.",
+        technologies: ["React", "TypeScript", "SCSS", "Dashboard"],
+        image: "/img/projects/storedesk.jpg",
+        link: "",
+        github: "https://github.com/afrkncgds/storedesk",
+    },
+    {
+        id: 3,
+        title: "TeamBoard | Sprint Panosu",
+        description: "Sürükle-bırak Kanban, WIP limiti uyarıları, sprint ilerlemesi ve kişi başı iş yükü takibi. Açık/koyu tema Sass map'lerinden üretilen CSS değişkenleriyle.",
+        technologies: ["React", "TypeScript", "SCSS", "Drag & Drop"],
+        image: "/img/projects/teamboard.jpg",
+        link: "",
+        github: "https://github.com/afrkncgds/teamboard",
+    },
+    {
+        id: 4,
         title: "Namaz Vakitleri | Mobil Uygulama",
         description: "Namaz vakitlerini gösteren React Native mobil uygulaması. Kişisel proje.",
         technologies: ["React Native", "TypeScript", "Mobil"],
@@ -11,7 +38,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 2,
+        id: 5,
         title: "Sadakat Uygulaması | Mobil Uygulama",
         description: "Müşteri sadakat programı için geliştirdiğim React Native uygulaması. Kişisel proje.",
         technologies: ["React Native", "TypeScript", "Mobil"],
@@ -20,7 +47,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 3,
+        id: 6,
         title: "VitrA | Dijital Fiyat Kataloğu & Renk Kartelası",
         description: "Dijital Fiyat Kataloğu, Renk Kartelası, Root RoadShow ve Root Configurator projelerinin backend ve frontend geliştirmesi.",
         technologies: ["React", "TypeScript", "Backend", "Responsive"],
@@ -29,7 +56,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 4,
+        id: 7,
         title: "Honda | Web Sitesi",
         description: "Honda web sitesinde data layer, SEO ve site içi eklentiler üzerine geliştirme.",
         technologies: ["JavaScript", "Data Layer", "SEO"],
@@ -38,7 +65,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 5,
+        id: 8,
         title: "Bitay | Web Sitesi",
         description: "Bitay web sitesini sıfırdan geliştirdim; frontend'in tamamı benim sorumluluğumdaydı.",
         technologies: ["React", "Sass", "Responsive"],
@@ -47,7 +74,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 6,
+        id: 9,
         title: "Archideco | E-ticaret Sitesi",
         description: "Archideco e-ticaret sitesi projesinde frontend geliştirme.",
         technologies: ["E-ticaret", "React", "UI"],
@@ -56,7 +83,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 7,
+        id: 10,
         title: "Gülenayva | CookieSuit & CookieConsent",
         description: "CookieSuit ve CookieConsent ürünlerinin frontend geliştirmesi.",
         technologies: ["React", "Çerez Onayı", "UI"],
@@ -65,7 +92,7 @@ export const PROJECTS: Project[] = [
         github: "",
     },
     {
-        id: 8,
+        id: 11,
         title: "Sinema Takip Sistemi",
         description: "Personel ve üye girişi olan biletleme sistemi: personel film ve salon yönetir, üyeler vizyondaki filmleri görüp bilet alır.",
         technologies: ["C#", "SQL", "Desktop"],
@@ -74,7 +101,7 @@ export const PROJECTS: Project[] = [
         github: "https://github.com/afrkncgds/Sinema-Takip-Sistemi",
     },
     {
-        id: 9,
+        id: 12,
         title: "Kütüphane Sistemi",
         description: "Kitap, dergi ve ansiklopedi ekleme/düzenleme; personel, üye ve ödünç takibi yapan kütüphane yönetim sistemi.",
         technologies: ["C#", "SQL", "Desktop"],
@@ -83,7 +110,7 @@ export const PROJECTS: Project[] = [
         github: "https://github.com/afrkncgds/Kutuphane-Sistemi",
     },
     {
-        id: 10,
+        id: 13,
         title: "Ajanda",
         description: "Kullanıcı ekleme, randevu görüntüleme/düzenleme ve yapılacaklar listesi içeren ajanda uygulaması.",
         technologies: ["C#", "SQL", "Desktop"],
@@ -92,7 +119,7 @@ export const PROJECTS: Project[] = [
         github: "https://github.com/afrkncgds/Ajanda",
     },
     {
-        id: 11,
+        id: 14,
         title: "Stok Takip Programı",
         description: "Ürün giriş/çıkışı yapılan, güncellenebilir stok takip sistemi.",
         technologies: ["C#", "SQL", "Desktop"],
