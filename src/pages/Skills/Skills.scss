@@ -89,17 +89,52 @@
   align-items: flex-start;
   margin-bottom: 2rem;
   position: relative;
-  padding-left: 50px;
+  padding-left: 20px;
   border-left: 2px solid #ff714a;
 }
 
 .timeline-year {
-  position: absolute;
-  left: 0;
-  top: 0;
+  display: block;
   font-weight: bold;
   color: #ff714a;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.education-group .skills-title + .timeline-item {
+  margin-top: 0;
+}
+
+.education-group .timeline-item + .skills-title {
+  margin-top: 1rem;
+}
+
+.skill-group {
+  margin-bottom: 1.5rem;
+}
+
+.skill-group-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 0.6rem;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skill-tag {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ff714a;
+  border-radius: 999px;
+  color: #ddd;
+  font-size: 0.85rem;
 }
 
 .timeline-content {
@@ -198,7 +233,7 @@
   }
 
   .timeline-item {
-    padding-left: 40px;
+    padding-left: 16px;
     margin-bottom: 1.5rem;
   }
 

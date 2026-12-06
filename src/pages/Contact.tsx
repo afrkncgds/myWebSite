@@ -31,10 +31,10 @@ const contactMethods = [
 ];
 
 const availability = [
-    "1-2 hafta içinde başlangıç",
-    "Remote / Hybrid",
-    "B2 İngilizce",
-    "Güvenli deployment & dokümantasyon",
+    "Web & Mobil",
+    "Frontend · Backend · API",
+    "Takım liderliği",
+    "Türkçe · İngilizce · Arapça",
 ];
 
 const ContactPage: React.FC = () => {
@@ -52,22 +52,22 @@ const ContactPage: React.FC = () => {
         >
             <div className="title-item">
                 <h1>İletişim</h1>
-                <p className="section-sub">Projeye hızlı onboard olan, ATS uyumlu profil</p>
+                <p className="section-sub">Web, mobil ve API projeleri için bana ulaşın</p>
             </div>
 
             <div className="contact-grid">
                 <div className="contact-cta">
                     <p className="eyebrow">Sizin için ne yapabilirim?</p>
-                    <h3>Frontend + ürün teslimat odağıyla birlikte çalışalım.</h3>
+                    <h3>Web, mobil ya da API projenizde birlikte çalışalım.</h3>
                     <p className="cta-text">
-                        Yakın zamanda başladıktan sonra roadmap/OKR eşlemesi, komponentleştirme ve
-                        ölçülebilir yayın süreci kurabilirim. Kısa toplantı için bana ulaşabilirsiniz.
+                        Responsive web siteleri, React Native uygulamaları ve Node.js servisleri
+                        geliştiriyor, ekipleri yönetiyorum. Kısa bir görüşme için bana ulaşabilirsiniz.
                     </p>
                     <div className="cta-actions">
                         <a className="btn primary" href={`mailto:${APP_CONFIG.contact.email}`}>
                             E-posta gönder
                         </a>
-                        <a className="btn ghost" href="/files/ayhan_furkan-cagdas_cv.pdf" download>
+                        <a className="btn ghost" href="/files/ayhan_furkan_cagdas_cv.pdf" download>
                             CV PDF
                         </a>
                     </div>

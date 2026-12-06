@@ -1,52 +1,51 @@
 import React, { memo } from "react";
 import MotionWrapper from "../../components/common/MotionWrapper";
-import { SKILLS, EDUCATION } from "../../data";
+import { SKILL_GROUPS, EXPERIENCE, EDUCATION, type TimelineItem } from "../../data";
 import "./Skills.scss";
+
+const Timeline: React.FC<{ items: TimelineItem[] }> = ({ items }) => (
+    <>
+        {items.map((item) => (
+            <div key={`${item.period}-${item.title}`} className="timeline-item">
+                <div className="timeline-content">
+                    <span className="timeline-year">{item.period}</span>
+                    <strong>{item.title}</strong>
+                    <p className="timeline-place">{item.place}</p>
+                    {item.desc && <p>{item.desc}</p>}
+                </div>
+            </div>
+        ))}
+    </>
+);
 
 const Skills: React.FC = memo(() => {
     return (
         <MotionWrapper direction="top">
-            <section className="section skills" aria-label="Skills and Education section">
+            <section className="section skills" aria-label="Deneyim, eğitim ve yetenekler">
                 <div className="title-item">
-                    <h1>Yetenekler</h1>
+                    <h1>Deneyim & Yetenekler</h1>
                 </div>
                 <div className="skills-experience-wrapper">
                     <div className="education-group">
-                        <h3 className="skills-title">Education</h3>
-                        {EDUCATION.map((item, index) => (
-                            <div key={`${item.year}-${index}`} className="timeline-item">
-                                <div className="timeline-year">{item.year}</div>
-                                <div className="timeline-content">
-                                    <strong>{item.title}</strong>
-                                    <p className="timeline-place">{item.place}</p>
-                                    <p>{item.desc}</p>
-                                </div>
-                            </div>
-                        ))}
+                        <h3 className="skills-title">Deneyim</h3>
+                        <Timeline items={EXPERIENCE} />
+
+                        <h3 className="skills-title">Eğitim</h3>
+                        <Timeline items={EDUCATION} />
                     </div>
 
                     <div className="skills-columns">
-                        <div className="skills-group">
-                            <h3 className="skills-title">Coding Skills</h3>
-                            {SKILLS.coding.map((skill) => (
-                                <div key={skill.name} className="skill-bar">
-                                    <div className="skill-bar-header">
-                                        <span>{skill.name}</span>
-                                        <span>{skill.value}%</span>
-                                    </div>
-                                    <div className="skill-bar-track">
-                                        <div
-                                            className="skill-bar-fill"
-                                            style={{ width: `${skill.value}%` }}
-                                            role="progressbar"
-                                            aria-valuenow={skill.value}
-                                            aria-valuemin={0}
-                                            aria-valuemax={100}
-                                        />
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
+                        <h3 className="skills-title">Yetenekler</h3>
+                        {SKILL_GROUPS.map((group) => (
+                            <div key={group.title} className="skill-group">
+                                <h4 className="skill-group-title">{group.title}</h4>
+                                <ul className="skill-tags">
+                                    {group.items.map((item) => (
+                                        <li key={item} className="skill-tag">{item}</li>
+                                    ))}
+                                </ul>
+                            </div>
+                        ))}
                     </div>
                 </div>
             </section>

@@ -18,7 +18,7 @@ const About: React.FC<AboutProps> = memo(({ onChangePage }) => {
             <div className="about-wrapper">
                 <div className="image-container">
                     <img 
-                        src="public/img/cv-foto.png"
+                        src="/img/cv-foto.png"
                         alt="Ayhan Furkan Çağdaş" 
                         loading="lazy"
                     />
@@ -32,19 +32,19 @@ const About: React.FC<AboutProps> = memo(({ onChangePage }) => {
                     </div>
                     <div className="text-block">
                         <p>
-                            Uzun yıllar yönetici konumunda iş deneyimi olan, ekip çalışmasına yatkın, 
-                            ikili ilişkileri iyi, temiz ve kısa kod yazılımına önem veren, sorumluluk 
-                            bilinci olan, stres yönetiminde başarılıyım.
+                            Pine-up Reklam Ajansı'nda Senior Frontend Developer ve takım lideriyim;
+                            ekibe gelen projeleri dağıtıyor, yazılım tarafının tamamından sorumluyum.
+                            React, React Native, Node.js ve WordPress ile uçtan uca projeler geliştiriyorum.
                         </p>
                         <p>
-                            Yenilikleri takip eden ve uyum sağlayan mid level full-stack developer ve 
-                            project manager assistanım. Teknik doküman okuyup takip edebilecek kadar 
-                            İngilizce bilgisine sahibim.
+                            Yazılıma geçmeden önce 11 yıl perakendede çalıştım ve mağaza müdürlüğü yaptım.
+                            Ekip yönetimi ve müşteri iletişimi tecrübemi bugün yazılım ekiplerine taşıyorum;
+                            temiz ve sade kod yazmaya önem veriyorum.
                         </p>
                     </div>
                     <div className="button-block">
                         <a 
-                            href="/files/ayhan_furjan-cagdas_cv.pdf" 
+                            href="/files/ayhan_furkan_cagdas_cv.pdf" 
                             download 
                             className="btn btn-primary-outline"
                             aria-label="Download CV"

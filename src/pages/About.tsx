@@ -2,6 +2,7 @@ import React from "react";
 import TitleSlider from "../components/layout/TitleSlider";
 import type { PageId } from "../types";
 import { APP_CONFIG } from "../config/app.config";
+import { EXPERIENCE } from "../data";
 import "./About/About.scss";
 
 interface AboutProps {
@@ -9,39 +10,17 @@ interface AboutProps {
 }
 
 const highlights = [
-    { label: "Frontend", value: "React / Svelte / Angular", detail: "Responsive, pixel-perfect teslimatlar" },
-    { label: "Backend", value: "Node.js / .NET / SQL", detail: "API, EF, ADO.NET, veri modelleme" },
-    { label: "Takım", value: "Takım yönetimi", detail: "PM asistanı, toplantı ve teslimat koordinasyonu" },
-];
-
-const experiences = [
-    {
-        role: "Front-End Developer",
-        company: "Pine-up Reklam Ajansı",
-        period: "2023 - Devam ediyor",
-        impact: [
-            "Gelen projelerin front-end'lerini responsive ve hızlı şekilde kodluyorum.",
-            "Ajans projelerinde performans ve SEO iyileştirmeleri yapıyorum.",
-            "Tasarım dağıtımı ve ekip içi görev paylaşımlarını yönetiyorum.",
-        ],
-    },
-    {
-        role: "Full-Stack Developer & Project Manager Assistant",
-        company: "Gülenayva İnteraktif Medya Ajansı",
-        period: "2020 - 2022",
-        impact: [
-            "React ve Svelte ile pixel-perfect front-end geliştirdim, Express API'leri bağladım.",
-            "Project manager asistanı olarak müşteri taleplerini ekiplerle eşleştirdim ve sprint takibine destek oldum.",
-            "25 kişilik ekibin günlük iş akışlarında kontrol ve ekip içi eğitimlerde rol aldım.",
-        ],
-    },
+    { label: "Frontend", value: "React / TypeScript / Svelte", detail: "Responsive, pixel-perfect arayüzler; performans ve SEO" },
+    { label: "Mobil & Backend", value: "React Native / Node.js / .NET", detail: "Mobil uygulamalar, API geliştirme ve entegrasyonlar" },
+    { label: "Liderlik", value: "Takım lideri", detail: "Proje dağıtımı, junior eğitimi; 11 yıllık perakende yöneticiliği" },
 ];
 
 const focusAreas = [
-    "Takım Yönetimi",
-    "Front-End Kodlama",
-    "Back-End Kodlama",
-    "UX-UI Bakış Açısı",
+    "Takım Liderliği",
+    "Frontend Geliştirme",
+    "Backend & API",
+    "React Native",
+    "WordPress",
     "SEO & Performans",
     "Türkçe, İngilizce, Arapça",
 ];
@@ -49,22 +28,22 @@ const focusAreas = [
 const workTypes = [
     {
         title: "Web Siteleri",
-        detail: "Kurumsal, e-ticaret, landing; responsive ve SEO odaklı",
-        tech: "React, Svelte, Angular, Sass, WordPress",
+        detail: "Kurumsal, e-ticaret ve kampanya siteleri; responsive ve SEO odaklı",
+        tech: "React, Svelte, Sass, WordPress",
     },
     {
         title: "Mobil Uygulamalar",
-        detail: "React Native, offline-first ve cihaz entegrasyonları",
-        tech: "React Native, Expo, SQLite",
+        detail: "React Native ile mobil uygulamalar",
+        tech: "React Native, TypeScript",
     },
     {
-        title: "Dashboard & Panel",
-        detail: "Yönetim panelleri, veri görselleştirme, rol bazlı erişim",
-        tech: "React, Node.js, .NET, SQL",
+        title: "API & Backend",
+        detail: "Node.js / Express servisleri ve frontend entegrasyonları",
+        tech: "Node.js, Express, REST API, MongoDB",
     },
     {
-        title: "Bilet / Üyelik / Katalog",
-        detail: "Stok, biletleme, katalog ve kütüphane yönetimi",
+        title: "Masaüstü & Yönetim Sistemleri",
+        detail: "Stok, biletleme, ajanda ve kütüphane yönetimi",
         tech: "C#, .NET, EF/ADO.NET, SQL",
     },
 ];
@@ -78,12 +57,13 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
                         <img src="/img/cv-foto.png" alt="Ayhan Furkan Çağdaş" loading="lazy" decoding="async" />
                     </div>
                     <div className="hero-heading">
-                        <div className="badge">Software Developer</div>
+                        <div className="badge">Full-Stack Developer</div>
                         <h1>Ayhan Furkan Çağdaş</h1>
                         <TitleSlider />
                         <p className="hero-subtitle">
-                            Frontend liderliğinde full-stack geliştirici. UI/UX, ürün operasyonu ve
-                            teslimat yönetiminde dengeli deneyim; ATS dostu, metrik bazlı çıktılar.
+                            Pine-up Reklam Ajansı'nda Senior Frontend Developer ve takım lideri. React,
+                            React Native, Node.js ve WordPress ile uçtan uca geliştirme; yazılımdan önce
+                            11 yıl perakendede çalıştım ve mağaza müdürlüğü yaptım.
                         </p>
                         <div className="hero-meta">
                             <span>{APP_CONFIG.contact.location}</span>
@@ -93,7 +73,7 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
                         <div className="hero-actions">
                             <a
                                 className="btn primary"
-                                href="/files/ayhan_furkan-cagdas_cv.pdf"
+                                href="/files/ayhan_furkan_cagdas_cv.pdf"
                                 download
                             >
                                 PDF CV
@@ -118,14 +98,14 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
                 <div className="about-card">
                     <div className="card-title">
                         <h3>Özet</h3>
-                        <p>Ajans ve ürün deneyimi</p>
+                        <p>Ajans, liderlik ve perakende deneyimi</p>
                     </div>
                     <ul className="ats-list">
-                        <li>Ajans projelerinde responsive ve performans odaklı front-end geliştirme</li>
-                        <li>.NET, EF/ADO.NET ve SQL ile backend geliştirme deneyimi</li>
-                        <li>WordPress tabanlı içerik yönetimi ve özelleştirme deneyimi</li>
-                        <li>Takım koordinasyonu, müşteri iletişimi ve sprint takibi</li>
-                        <li>SEO, performans optimizasyonu ve temiz kod yaklaşımı</li>
+                        <li>Senior Frontend Developer ve takım lideri; projeleri ekibe dağıtıp yazılım tarafının tamamını yönetiyorum</li>
+                        <li>React, Svelte ve WordPress ile responsive, performans ve SEO odaklı web projeleri</li>
+                        <li>Node.js / Express ile API geliştirme ve entegrasyonlar; C#, .NET ve SQL geçmişi</li>
+                        <li>React Native ile iki mobil uygulama: Namaz Vakitleri ve sadakat uygulaması</li>
+                        <li>25 kişilik ekipte iş akışı takibi ve junior eğitimi; öncesinde 11 yıl perakende ve mağaza müdürlüğü</li>
                     </ul>
                     <div className="contact-inline">
                         <a href={`mailto:${APP_CONFIG.contact.email}`}>{APP_CONFIG.contact.email}</a>
@@ -162,24 +142,20 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
 
             <section className="about-experience about-card">
                 <div className="card-title">
-                    <h3>Deneyim & Etki</h3>
-                    <p>Ölçülebilir sonuçlar ve teslimatlar</p>
+                    <h3>Deneyim</h3>
+                    <p>Perakendeden yazılım liderliğine</p>
                 </div>
                 <div className="experience-list">
-                    {experiences.map((item) => (
-                        <div key={item.role} className="experience-item">
+                    {EXPERIENCE.map((item) => (
+                        <div key={`${item.period}-${item.title}`} className="experience-item">
                             <div className="experience-header">
                                 <div>
-                                    <h4>{item.role}</h4>
-                                    <p>{item.company}</p>
+                                    <h4>{item.title}</h4>
+                                    <p>{item.place}</p>
                                 </div>
                                 <span className="period">{item.period}</span>
                             </div>
-                            <ul>
-                                {item.impact.map((impact) => (
-                                    <li key={impact}>{impact}</li>
-                                ))}
-                            </ul>
+                            {item.desc && <p className="experience-desc">{item.desc}</p>}
                         </div>
                     ))}
                 </div>

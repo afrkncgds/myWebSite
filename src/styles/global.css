@@ -1,3 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+:root {
+  --color-bg: #040814;
+  --color-surface: #0a1122;
+  --color-panel: #0d162c;
+  --color-card: #101b34;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(163, 247, 199, 0.5);
+  --color-text: #f1f5ff;
+  --color-muted: #c2cee3;
+  --color-accent: #9cf7c7;
+  --color-accent-2: #8ab8ff;
+  --gradient-app: linear-gradient(135deg, #050915 0%, #0a1326 45%, #0c1933 100%);
+  --gradient-surface: linear-gradient(180deg, rgba(12, 22, 42, 0.95), rgba(7, 10, 22, 0.98));
+  --gradient-card: linear-gradient(180deg, rgba(13, 23, 43, 0.92), rgba(9, 13, 26, 0.96));
+  --gradient-header: linear-gradient(90deg, #0b152c, #0d2145);
+  --gradient-sidebar: linear-gradient(180deg, #0b152c, #0a1127);
+  --gradient-accent: linear-gradient(120deg, rgba(156, 247, 199, 0.85), rgba(138, 184, 255, 0.8));
+  --gradient-chip: linear-gradient(135deg, rgba(156, 247, 199, 0.12), rgba(138, 184, 255, 0.12));
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,26 +26,34 @@
 }
 
 body {
-  background-color: #000000;
-  color: #fff;
-  font-family: "Inter", sans-serif;
+  background: var(--gradient-app);
+  color: var(--color-text);
+  font-family: "Space Grotesk", "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
 }
 
 button {
   background: transparent;
   border: none;
-  color: #fff;
+  color: var(--color-text);
   cursor: pointer;
   transition: 0.2s;
 }
 button:hover {
-  color: #00adb5;
+  color: var(--color-accent);
 }
 
 .app-container {
   display: flex;
-  height: 100vh;
-  background-color: #000000;
+  min-height: 100vh;
+  background-color: var(--color-bg);
 }
 
 @media (max-width: 768px) {
@@ -38,13 +67,19 @@ button:hover {
 }
 
 .content {
-  background-color: #1f1f1f;
+  background: var(--gradient-surface);
   flex: 1;
-  padding: 36px;
-  height: 100%;
+  padding: 32px;
+  min-height: 100vh;
   overflow-y: auto;
   width: 100%;
   box-sizing: border-box;
+  border-left: 1px solid var(--color-border-strong);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
 }
 
 .section {
@@ -55,12 +90,12 @@ button:hover {
 
 @media (max-width: 1024px) {
   .content {
-    padding: 30px 24px;
+    padding: 28px 20px;
   }
 }
 @media (max-width: 768px) {
   .content {
-    padding: 20px 16px;
+    padding: 20px 14px;
     overflow-x: hidden;
   }
   .section {

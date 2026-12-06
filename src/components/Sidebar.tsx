@@ -86,7 +86,7 @@ const Sidebar: React.FC<SidebarProps> = memo(({
                             Web Sitem
                         </a>
                     </div>
-                    <a href="/files/ayhan_furkan-cagdas_cv.pdf" className="aside-cta" download>
+                    <a href="/files/ayhan_furkan_cagdas_cv.pdf" className="aside-cta" download>
                         CV'yi indir
                     </a>
                     <div className="aside-copy">
