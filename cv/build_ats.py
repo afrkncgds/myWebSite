@@ -377,6 +377,8 @@ def render_docx(d, path):
         return p
 
     def heading(text):
+        if d["lang"] == "tr":
+            text = text.replace("i", "İ").replace("ı", "I")
         p = para(text.upper(), 11, True, color=NAVY, after=3)
         p.paragraph_format.space_before = Pt(9)
         p.paragraph_format.keep_with_next = True
