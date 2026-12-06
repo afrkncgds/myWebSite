@@ -1,9 +1,94 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 5173 },
-    { "name": "storedesk", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "../storedesk", "run", "dev", "--", "--port", "5181", "--strictPort"], "port": 5181 },
-    { "name": "teamboard", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "../teamboard", "run", "dev", "--", "--port", "5182", "--strictPort"], "port": 5182 },
-    { "name": "kartela", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "../kartela", "run", "dev", "--", "--port", "5183", "--strictPort"], "port": 5183 }
+    {
+      "name": "dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "storedesk",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../storedesk",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5181",
+        "--strictPort"
+      ],
+      "port": 5181
+    },
+    {
+      "name": "teamboard",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../teamboard",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5182",
+        "--strictPort"
+      ],
+      "port": 5182
+    },
+    {
+      "name": "kartela",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../kartela",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5183",
+        "--strictPort"
+      ],
+      "port": 5183
+    },
+    {
+      "name": "metalens",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../metalens",
+        "start"
+      ],
+      "port": 8787
+    },
+    {
+      "name": "randevum",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../randevum",
+        "start"
+      ],
+      "port": 8788
+    },
+    {
+      "name": "cuzdan",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../cuzdan",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5186",
+        "--strictPort"
+      ],
+      "port": 5186
+    }
   ]
 }
