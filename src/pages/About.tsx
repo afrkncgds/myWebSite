@@ -76,7 +76,15 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
                                 href="/files/ayhan_furkan_cagdas_cv.pdf"
                                 download
                             >
-                                PDF CV
+                                CV (TR)
+                            </a>
+                            <a
+                                className="btn ghost"
+                                href="/files/ayhan_furkan_cagdas_cv_en.pdf"
+                                download
+                                hrefLang="en"
+                            >
+                                CV (EN)
                             </a>
                             <button className="btn ghost" onClick={() => onChangePage("contact")}>
                                 İletişim kur
