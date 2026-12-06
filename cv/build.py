@@ -37,7 +37,7 @@ TR = {
         "skills": "Yetenekler",
     },
     "birth": "06.12.1989",
-    "location": "Ümraniye, İstanbul",
+    "location": "Kadıköy, İstanbul",
     "about": (
         "Pine-up Reklam Ajansı'nda Senior Frontend Developer ve takım lideriyim; "
         "projeleri ekibe dağıtıyor, yazılım tarafının tamamından sorumluyum. React, "
@@ -135,7 +135,7 @@ EN = {
         "skills": "Skills",
     },
     "birth": None,
-    "location": "Istanbul, Türkiye",
+    "location": "Kadıköy, Istanbul",
     "about": (
         "Senior Frontend Developer and team lead at Pine-up Advertising Agency, where I "
         "distribute projects across the team and own the software side end to end. I build "
