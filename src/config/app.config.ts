@@ -15,6 +15,6 @@ export const APP_CONFIG = {
     social: {
         github: "https://github.com/afrkncgds",
         linkedin: "https://www.linkedin.com/in/furkan-%C3%A7a%C4%9Fda%C5%9F-41058292",
-        website: "https://ayhanfurkancagdas.dev",
+        website: "https://ayhanfurkancagdas.vercel.app",
     },
 } as const;
