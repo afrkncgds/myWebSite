@@ -95,14 +95,14 @@ TR = {
         ("Kariyer Mimarı Eğitim Kurumu Sertifikaları",
          "Microsoft Yazılım Uzmanlığı · Web Tasarım Uzmanlığı · Android Uygulama Geliştirme Uzmanlığı", ""),
     ],
-    "pro_intro": "Birçok büyük markaya proje üreten ajanslarda yer aldığım projelerden bazıları:",
+    "pro_intro": "Gülenayva İnteraktif Medya Ajansı'nda yer aldığım müşteri projelerinden bazıları:",
     "pro_projects": [
         ("VitrA", "Dijital Fiyat Kataloğu, Renk Kartelası, Root RoadShow ve Root Configurator "
                   "projelerinin backend ve frontend kısımları."),
         ("Honda", "Web sitesinde data layer, SEO ve site içi eklentiler."),
         ("Bitay", "Web sitesini sıfırdan geliştirdim; frontend'in tamamı benim sorumluluğumdaydı."),
         ("Archideco", "E-ticaret sitesi projesinde frontend geliştirme."),
-        ("Gülenayva", "CookieSuit ve CookieConsent ürünlerinin frontend geliştirmesi."),
+        ("CookieSuit & CookieConsent", "Gülenayva'nın çerez onayı ürünlerinin frontend geliştirmesi."),
     ],
     "own_projects": [
         ("Namaz Vakitleri", "React Native ile geliştirdiğim mobil uygulama (geliştirme aşamasında)."),
@@ -193,14 +193,14 @@ EN = {
         ("Kariyer Mimarı Training Institute Certificates",
          "Microsoft Software Specialist · Web Design Specialist · Android Application Development Specialist", ""),
     ],
-    "pro_intro": "Selected projects from agencies delivering work for major brands:",
+    "pro_intro": "Selected client projects I worked on at Gülenayva Interactive Media Agency:",
     "pro_projects": [
         ("VitrA", "Back-end and front-end of the Digital Price Catalog, Color Chart, Root RoadShow "
                   "and Root Configurator projects."),
         ("Honda", "Website data layer, SEO and on-site plugins."),
         ("Bitay", "Built the website from scratch; the entire front-end was my responsibility."),
         ("Archideco", "Front-end development for the e-commerce website."),
-        ("Gülenayva", "Front-end of the CookieSuit and CookieConsent products."),
+        ("CookieSuit & CookieConsent", "Front-end of Gülenayva's cookie consent products."),
     ],
     "own_projects": [
         ("Prayer Times", "Mobile app built with React Native (in progress)."),

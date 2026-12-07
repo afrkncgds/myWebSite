@@ -106,7 +106,7 @@ TR = {
             ],
         },
     ],
-    "client_title": "Müşteri Projeleri (Ajans)",
+    "client_title": "Müşteri Projeleri (Gülenayva)",
     "client_projects": [
         ("VitrA", "Dijital Fiyat Kataloğu, Renk Kartelası, Root RoadShow ve Root Configurator; backend ve frontend."),
         ("Honda", "Web sitesinde data layer, SEO ve site içi eklentiler."),
@@ -232,7 +232,7 @@ EN = {
             ],
         },
     ],
-    "client_title": "Client Projects (Agency)",
+    "client_title": "Client Projects (Gülenayva)",
     "client_projects": [
         ("VitrA", "Digital Price Catalog, Color Chart, Root RoadShow and Root Configurator; back end and front end."),
         ("Honda", "Website data layer, SEO and on-site plugins."),
