@@ -1,0 +1,26 @@
+.title-slider {
+  display: grid;
+  margin: 0;
+}
+.title-slider .title-text {
+  grid-area: 1/1;
+  margin: 0;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+.title-slider .title-text.is-active {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title-slider .title-text {
+    transform: none;
+    transition: opacity 0.2s linear;
+  }
+}
+
+/*# sourceMappingURL=TitleSlider.css.map */

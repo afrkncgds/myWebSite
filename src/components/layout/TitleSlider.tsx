@@ -1,34 +1,37 @@
 // src/components/layout/TitleSlider.tsx
 
 import React, { useState, useEffect } from 'react';
-import { type JobTitle, TITLES } from "../../data";
+import { TITLES } from "../../data";
+import "./TitleSlider.scss";
 
+const INTERVAL_MS = 3000;
 
+/**
+ * Cycles through TITLES with a cross-fade.
+ * All titles sit in the same grid cell, so the box is always as wide as the
+ * longest title and the layout never shifts when the title changes.
+ */
 const TitleSlider: React.FC = () => {
-    // 1. Durum (State): Şu anki gösterilen unvanın indeksi
     const [currentIndex, setCurrentIndex] = useState<number>(0);
 
-    // 2. useEffect: Otomatik değişimi yöneten kısım
     useEffect(() => {
-        // Belirli aralıklarla (örneğin 3 saniyede bir) indeksi artır
         const intervalId = setInterval(() => {
-            // Bir sonraki indeksi hesapla (dizinin sonuna gelince başa dön)
             setCurrentIndex((prevIndex) => (prevIndex + 1) % TITLES.length);
-        }, 3000); // 3000 milisaniye = 3 saniye
-
-        // Bileşen DOM'dan kaldırıldığında (unmount) interval'i temizle
+        }, INTERVAL_MS);
         return () => clearInterval(intervalId);
-    }, []); // Boş bağımlılık dizisi, sadece bir kez çalışacağı anlamına gelir.
+    }, []);
 
-    // 3. Render: Şu anki unvanı göster
-    const currentTitle: JobTitle = TITLES[currentIndex];
-
-    // İstenen HTML yapısını kullanıyoruz
     return (
-        <div className="title-item">
-            {/* Unvanın tipinin JobTitle olduğu garanti altına alınmış olur */}
-            <h2 className="title-text">{currentTitle}</h2>
-            {/* İsteğe bağlı olarak ek bir açıklama eklenebilir */}
+        <div className="title-item title-slider">
+            {TITLES.map((title, i) => (
+                <span
+                    key={title}
+                    className={`title-text${i === currentIndex ? " is-active" : ""}`}
+                    aria-hidden={i !== currentIndex}
+                >
+                    {title}
+                </span>
+            ))}
         </div>
     );
 };

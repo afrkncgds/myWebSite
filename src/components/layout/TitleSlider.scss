@@ -1,0 +1,28 @@
+// All titles share one grid cell: the box takes the width of the longest
+// title, so switching titles never moves surrounding content.
+.title-slider {
+  display: grid;
+  margin: 0;
+
+  .title-text {
+    grid-area: 1 / 1;
+    margin: 0;
+    font-weight: 700;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+
+    &.is-active {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title-slider .title-text {
+    transform: none;
+    transition: opacity 0.2s linear;
+  }
+}
