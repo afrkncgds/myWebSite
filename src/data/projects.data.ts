@@ -7,7 +7,7 @@ export const PROJECTS: Project[] = [
         description: "Express ve SQLite API'li randevu sistemi: mola, izin günü ve hizmet süresine göre boş saat hesabı, transaction ile çift rezervasyon koruması, kodla iptal ve PIN korumalı yönetim takvimi.",
         technologies: ["React", "Node.js", "Express", "SQLite"],
         image: "/img/projects/randevum.jpg",
-        link: "",
+        link: "https://randevum-red.vercel.app",
         github: "https://github.com/afrkncgds/randevum",
     },
     {
@@ -16,7 +16,7 @@ export const PROJECTS: Project[] = [
         description: "Node.js sunucusu sayfayı çekip 18 SEO kontrolünden geçiriyor; React arayüzü puan, Google ve paylaşım kartı önizlemesi ve başlık yapısını gösteriyor. SSRF koruması ve rate limit içeriyor.",
         technologies: ["React", "Node.js", "Express", "SEO"],
         image: "/img/projects/metalens.jpg",
-        link: "",
+        link: "https://metalens-seven.vercel.app",
         github: "https://github.com/afrkncgds/metalens",
     },
     {
@@ -25,7 +25,7 @@ export const PROJECTS: Project[] = [
         description: "Svelte 5 ile bütçe uygulaması: SVG kümülatif harcama grafiği, gider dağılımı, ay sonu tahminli kategori bütçeleri ve Türkçe sayı biçimini destekleyen CSV içe/dışa aktarma.",
         technologies: ["Svelte", "TypeScript", "SCSS", "SVG"],
         image: "/img/projects/cuzdan.jpg",
-        link: "",
+        link: "https://cuzdan-green.vercel.app",
         github: "https://github.com/afrkncgds/cuzdan",
     },
     {
@@ -34,7 +34,7 @@ export const PROJECTS: Project[] = [
         description: "Desen, ebat, renk ve derz seçimiyle canlı SVG önizleme; fire payı ve kutu adediyle otomatik teklif. Tasarım URL ile paylaşılabiliyor, renk kartelasında filtre ve favoriler var.",
         technologies: ["React", "TypeScript", "SCSS", "SVG"],
         image: "/img/projects/kartela.jpg",
-        link: "",
+        link: "https://kartela-delta.vercel.app",
         github: "https://github.com/afrkncgds/kartela",
     },
     {
@@ -43,7 +43,7 @@ export const PROJECTS: Project[] = [
         description: "Ciro, sepet ortalaması ve dönüşüm KPI'ları, hedef çizgili günlük ciro grafiği, kritik stok ve sipariş listesi, kuralları kontrol eden haftalık vardiya planı.",
         technologies: ["React", "TypeScript", "SCSS", "Dashboard"],
         image: "/img/projects/storedesk.jpg",
-        link: "",
+        link: "https://storedesk-omega.vercel.app",
         github: "https://github.com/afrkncgds/storedesk",
     },
     {
@@ -52,7 +52,7 @@ export const PROJECTS: Project[] = [
         description: "Sürükle-bırak Kanban, WIP limiti uyarıları, sprint ilerlemesi ve kişi başı iş yükü takibi. Açık/koyu tema Sass map'lerinden üretilen CSS değişkenleriyle.",
         technologies: ["React", "TypeScript", "SCSS", "Drag & Drop"],
         image: "/img/projects/teamboard.jpg",
-        link: "",
+        link: "https://teamboard-inky.vercel.app",
         github: "https://github.com/afrkncgds/teamboard",
     },
     {
