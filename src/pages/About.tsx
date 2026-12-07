@@ -12,7 +12,7 @@ interface AboutProps {
 const highlights = [
     { label: "Frontend", value: "React / TypeScript / Svelte", detail: "Responsive, pixel-perfect arayüzler; performans ve SEO" },
     { label: "Mobil & Backend", value: "React Native / Node.js / .NET", detail: "Mobil uygulamalar, API geliştirme ve entegrasyonlar" },
-    { label: "Liderlik", value: "Takım lideri", detail: "Proje dağıtımı, junior eğitimi; 11 yıllık perakende yöneticiliği" },
+    { label: "Liderlik", value: "Takım lideri", detail: "Proje dağıtımı ve ekip yönetimi; 11 yıllık perakende yöneticiliği" },
 ];
 
 const focusAreas = [
@@ -110,10 +110,10 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
                     </div>
                     <ul className="ats-list">
                         <li>Senior Frontend Developer ve takım lideri; projeleri ekibe dağıtıp yazılım tarafının tamamını yönetiyorum</li>
-                        <li>React, Svelte ve WordPress ile responsive, performans ve SEO odaklı web projeleri</li>
+                        <li>Gülenayva'da JavaScript, React, Svelte ve Node.js'i öğrendim; Pine-up'ta WordPress ile kurumsal ve kampanya siteleri geliştiriyorum</li>
                         <li>Node.js / Express ile API geliştirme ve entegrasyonlar; C#, .NET ve SQL geçmişi</li>
                         <li>React Native ile iki mobil uygulama: Namaz Vakitleri ve sadakat uygulaması</li>
-                        <li>25 kişilik ekipte iş akışı takibi ve junior eğitimi; öncesinde 11 yıl perakende ve mağaza müdürlüğü</li>
+                        <li>Gülenayva'da junior'dan mid-level'a yükselip Proje Müdür Yardımcısı olarak yönetime geçtim; öncesinde 11 yıl perakende ve mağaza müdürlüğü</li>
                     </ul>
                     <div className="contact-inline">
                         <a href={`mailto:${APP_CONFIG.contact.email}`}>{APP_CONFIG.contact.email}</a>

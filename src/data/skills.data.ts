@@ -29,7 +29,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     },
     {
         title: "Yönetim",
-        items: ["Takım Liderliği", "Proje Yönetimi", "Müşteri İletişimi", "Junior Eğitimi"],
+        items: ["Takım Liderliği", "Proje Yönetimi", "Müşteri İletişimi", "Ekip Koordinasyonu"],
     },
 ];
 
@@ -38,7 +38,7 @@ export const EXPERIENCE: TimelineItem[] = [
         period: "2023 – Günümüz",
         title: "Senior Frontend Developer & Takım Lideri",
         place: "Pine-up Reklam Ajansı",
-        desc: "Frontend Developer olarak başlayıp senior seviyeye geçtim. Ekibe gelen projeleri dağıtıyor ve yazılım tarafının tamamından sorumluyum. React ve WordPress projeleri, Node.js ile geliştirilen servisler ve API entegrasyonları; performans ve SEO iyileştirmeleri.",
+        desc: "Frontend Developer olarak başlayıp senior seviyeye geçtim; takım lideri olarak yönetimdeyim. Ekibe gelen projeleri dağıtıyor ve yazılım tarafının tamamından sorumluyum. WordPress, TypeScript, teknik SEO ve web performansını burada öğrendim; React ve WordPress projeleri, Node.js servisleri ve API entegrasyonları geliştiriyorum.",
     },
     {
         period: "2022 – 2023",
@@ -48,9 +48,9 @@ export const EXPERIENCE: TimelineItem[] = [
     },
     {
         period: "2020 – 2022",
-        title: "Full-Stack Developer & Project Manager Assistant",
+        title: "Full-Stack Developer (Junior → Mid-Level) & Proje Müdür Yardımcısı",
         place: "Gülenayva İnteraktif Medya Ajansı",
-        desc: "React ve Svelte ile pixel perfect, responsive arayüzler; Express ile API geliştirme ve frontend'e bağlama. Müşteri toplantıları, 25 kişilik ekibin günlük iş akışı ve yeni katılan junior geliştiricilerin eğitimi.",
+        desc: "Junior olarak başladım; JavaScript, HTML, CSS, React, Svelte ve Node.js'i burada öğrendim. Mid-level seviyeye yükseldim ve aynı dönemde Proje Müdür Yardımcısı olarak yönetime geçtim: müşteri kararlarını ekiplere aktarma, ilerleyiş takibi ve yeni junior'ların projelere katılımının koordinasyonu.",
     },
     {
         period: "2009 – 2020",
