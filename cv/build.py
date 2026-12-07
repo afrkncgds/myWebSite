@@ -44,9 +44,9 @@ TR = {
         "React Native, Node.js ve WordPress ile uçtan uca geliştirme yapıyorum. "
         "Yazılıma geçmeden önce 11 yıl perakendede çalıştım ve mağaza müdürlüğü yaptım; "
         "ekip yönetimi ve müşteri iletişimi tecrübemi yazılım ekiplerine taşıyorum. "
-        "Teknik dokümanları İngilizce takip edebiliyor, dilimi geliştirmek için kursa devam ediyorum."
+        "İngilizcem A2 (temel) seviyesinde; teknik dokümanları İngilizce takip edebiliyorum."
     ),
-    "languages": ["Türkçe", "İngilizce", "Arapça"],
+    "languages": ["Türkçe", "İngilizce (A2)", "Arapça"],
     "expertise": ["Takım Liderliği", "Frontend Geliştirme", "Backend & API",
                   "Mobil (React Native)", "UX-UI Bakış Açısı"],
     "experience": [
@@ -141,10 +141,10 @@ EN = {
         "distribute projects across the team and own the software side end to end. I build "
         "with React, React Native, Node.js and WordPress. Before software I spent 11 years in "
         "retail, the last of them as a store manager, and I bring that team management and "
-        "customer communication experience to development teams. I read and follow technical "
-        "documentation in English and attend a language course to improve further."
+        "customer communication experience to development teams. My English is at A2 "
+        "(elementary) level and I read and follow technical documentation in English."
     ),
-    "languages": ["Turkish", "English", "Arabic"],
+    "languages": ["Turkish", "English (A2)", "Arabic"],
     "expertise": ["Team Leadership", "Front-End Development", "Back-End & APIs",
                   "Mobile (React Native)", "UX/UI Perspective"],
     "experience": [

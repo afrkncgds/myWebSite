@@ -86,7 +86,6 @@ Bu bilgiler bende yoktu, uydurmadım. Eklersen CV belirgin şekilde güçlenir:
 
 - **Rakamlar.** ATS ve İK en çok ölçülebilir sonuçlara bakıyor. Örnekler: kaç kişilik ekibi yönettiğin (Pine-up), yılda kaç proje teslim edildiği, bir sitede sayfa hızı veya SEO skorunun ne kadar arttığı, mağazada yönettiğin personel sayısı ve ciro hedefi.
 - **Perakende firma adları.** "Perakende Sektörü" yerine gerçek firma adları ve son unvan daha güvenilir duruyor.
-- **İngilizce seviyesi.** Bir sınav ya da kurs seviyesi varsa (ör. B1) yaz. İlanlar sıklıkla seviye filtreliyor.
 - **Arapça seviyesi.**
 - **İÜ'deki yeni bölüm.** 9 Aralık sonrası Eğitim kısmını yeni bölüm ve "Devam ediyor" ile güncelle.
 - **Yayındaki projeler.** React Native uygulamalarından biri mağazaya çıkarsa linkini Projeler'e ekle.

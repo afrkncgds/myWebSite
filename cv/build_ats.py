@@ -150,7 +150,7 @@ TR = {
         ("CMS & SEO", "WordPress, teknik SEO, data layer, web performansı"),
         ("Araçlar", "Git, GitHub, GitLab, Vite, Prompt Engineering"),
     ],
-    "languages": "Türkçe (ana dil), İngilizce (teknik dokümantasyon; kursa devam ediyor), Arapça",
+    "languages": "Türkçe (ana dil), İngilizce (A2, temel seviye; teknik dokümantasyonu takip edebiliyorum), Arapça",
 }
 
 EN = {
@@ -270,7 +270,7 @@ EN = {
         ("CMS & SEO", "WordPress, technical SEO, data layer, web performance"),
         ("Tools", "Git, GitHub, GitLab, Vite, Prompt Engineering"),
     ],
-    "languages": "Turkish (native), English (technical documentation; taking a course), Arabic",
+    "languages": "Turkish (native), English (A2, elementary; comfortable with technical documentation), Arabic",
 }
 
 CSS = """
