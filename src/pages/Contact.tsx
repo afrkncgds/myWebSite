@@ -67,7 +67,7 @@ const ContactPage: React.FC = () => {
                         <a className="btn primary" href={`mailto:${APP_CONFIG.contact.email}`}>
                             E-posta gönder
                         </a>
-                        <a className="btn ghost" href="/files/ayhan_furkan_cagdas_cv.pdf" download>
+                        <a className="btn ghost" href="/files/ayhan_furkan_cagdas_cv_ats.pdf" download>
                             CV PDF
                         </a>
                     </div>

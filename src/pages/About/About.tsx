@@ -44,7 +44,7 @@ const About: React.FC<AboutProps> = memo(({ onChangePage }) => {
                     </div>
                     <div className="button-block">
                         <a 
-                            href="/files/ayhan_furkan_cagdas_cv.pdf" 
+                            href="/files/ayhan_furkan_cagdas_cv_ats.pdf" 
                             download 
                             className="btn btn-primary-outline"
                             aria-label="Download CV"

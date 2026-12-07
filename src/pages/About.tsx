@@ -73,14 +73,14 @@ const About: React.FC<AboutProps> = ({ onChangePage }) => {
                         <div className="hero-actions">
                             <a
                                 className="btn primary"
-                                href="/files/ayhan_furkan_cagdas_cv.pdf"
+                                href="/files/ayhan_furkan_cagdas_cv_ats.pdf"
                                 download
                             >
                                 CV (TR)
                             </a>
                             <a
                                 className="btn ghost"
-                                href="/files/ayhan_furkan_cagdas_cv_en.pdf"
+                                href="/files/ayhan_furkan_cagdas_cv_ats_en.pdf"
                                 download
                                 hrefLang="en"
                             >
