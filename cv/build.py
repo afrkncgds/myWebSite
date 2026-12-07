@@ -57,8 +57,8 @@ TR = {
             "items": [
                 "Frontend Developer olarak başladım, senior seviyeye yükseldim. Ekibe gelen "
                 "projeleri dağıtıyor ve yazılım tarafının tamamından sorumluyum.",
-                "React ve WordPress ile responsive projeler; Node.js ile servis geliştirme "
-                "ve API entegrasyonları.",
+                "WordPress, TypeScript, teknik SEO ve web performansını burada öğrendim; React ve "
+                "WordPress ile responsive projeler, Node.js ile servis ve API entegrasyonları.",
                 "Şirket içi projelerde performans ve SEO iyileştirmeleri.",
             ],
         },
@@ -69,15 +69,16 @@ TR = {
             "items": ["Kadroya geçmeden önce ajansın projelerinde freelance frontend geliştirme."],
         },
         {
-            "title": "Full-Stack Developer & Project Manager Assistant",
+            "title": "Full-Stack Developer (Junior → Mid) & Proje Müdür Yardımcısı",
             "place": "Gülenayva İnteraktif Medya Ajansı",
             "period": "2020 – 2022",
             "items": [
-                "React ve Svelte ile pixel perfect, responsive arayüzler; Express ile API "
-                "geliştirip frontend'e bağladım.",
-                "Müşteri toplantılarına katılıp talepleri tasarım ve yazılım ekiplerine aktardım.",
-                "25 kişilik ekibin günlük iş akışından, biten işlerin kontrolünden ve yeni "
-                "katılan junior arkadaşların eğitiminden sorumluydum.",
+                "Junior olarak başladım; JavaScript, HTML, CSS, React, Svelte ve Node.js'i burada "
+                "öğrendim, mid-level'a yükseldim ve aynı dönemde yönetime geçtim.",
+                "React ve Svelte ile pixel perfect, responsive arayüzler; Node.js / Express ile API "
+                "entegrasyonlarında görev aldım.",
+                "Proje Müdür Yardımcısı olarak müşteri kararlarını ekiplere aktarıp ilerleyişi "
+                "takip ettim; yeni junior'ların projelere dahil olmasını koordine ettim.",
             ],
         },
         {
@@ -155,7 +156,8 @@ EN = {
             "items": [
                 "Joined as Frontend Developer and grew into the senior role. I distribute incoming "
                 "projects across the team and own the whole software side.",
-                "Responsive projects with React and WordPress; Node.js services and API integrations.",
+                "Learned WordPress, TypeScript, technical SEO and web performance here; responsive "
+                "projects with React and WordPress, Node.js services and API integrations.",
                 "Performance and SEO improvements for in-house projects.",
             ],
         },
@@ -166,15 +168,16 @@ EN = {
             "items": ["Front-end development on the agency's projects before joining full time."],
         },
         {
-            "title": "Full-Stack Developer & Project Manager Assistant",
+            "title": "Full-Stack Developer (Junior → Mid) & Assistant Project Manager",
             "place": "Gülenayva Interactive Media Agency",
             "period": "2020 – 2022",
             "items": [
-                "Built pixel-perfect, responsive front-ends with React and Svelte; built APIs with "
-                "Express and integrated them with the front-end.",
-                "Attended client meetings and relayed requirements to the design and development teams.",
-                "Responsible for the daily workflow of a 25-person team, reviewing completed work "
-                "and training newly joined junior team members.",
+                "Started as a junior; learned JavaScript, HTML, CSS, React, Svelte and Node.js here, "
+                "grew to mid-level and moved into management in the same period.",
+                "Pixel-perfect, responsive front-ends with React and Svelte; worked on API "
+                "integrations with Node.js / Express.",
+                "As Assistant Project Manager, relayed client decisions to the teams, tracked "
+                "progress and coordinated onboarding of new junior developers.",
             ],
         },
         {

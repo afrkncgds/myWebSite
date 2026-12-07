@@ -64,6 +64,7 @@ TR = {
             "dates": "2023 – Günümüz",
             "bullets": [
                 "Frontend Developer olarak başladım; Senior Frontend Developer ve takım lideri rolüne yükseldim.",
+                "WordPress, TypeScript, teknik SEO, data layer ve web performansını Pine-up'ta öğrenip projelerde uyguluyorum.",
                 "Ekibe gelen projeleri planlayıp geliştiricilere dağıtıyor, yazılım tarafının tamamından "
                 "(teknik kararlar, geliştirme, teslim) sorumluyum.",
                 "React, TypeScript ve WordPress ile responsive, SEO uyumlu kurumsal ve kampanya siteleri geliştiriyorum.",
@@ -78,16 +79,19 @@ TR = {
             "bullets": ["Kadroya geçmeden önce ajansın müşteri projelerinde frontend geliştirme yaptım."],
         },
         {
-            "title": "Full-Stack Developer & Proje Yöneticisi Asistanı",
+            "title": "Full-Stack Developer (Junior → Mid-Level) & Proje Müdür Yardımcısı",
             "company": "Gülenayva İnteraktif Medya Ajansı", "place": "İstanbul",
             "dates": "2020 – 2022",
             "bullets": [
-                "React ve Svelte ile pixel perfect, responsive arayüzler geliştirdim.",
-                "Express ile REST API'ler yazıp frontend uygulamalarına entegre ettim.",
-                "CookieSuit ve CookieConsent ürünlerinin frontend geliştirmesini yaptım.",
-                "Müşteri toplantılarına katılıp talepleri tasarım ve yazılım ekiplerine aktardım.",
-                "25 kişilik ekibin günlük iş akışını takip ettim, biten işleri kontrol ettim ve yeni "
-                "katılan junior geliştiricilerin eğitiminden sorumluydum.",
+                "Junior Full-Stack Developer olarak başladım; JavaScript, HTML, CSS, React, Svelte ve "
+                "Node.js'i burada öğrenip gerçek projelerde kullandım.",
+                "Mid-level seviyeye yükseldim; aynı dönemde Proje Müdür Yardımcısı olarak yönetim tarafına geçtim.",
+                "Tasarımları React ve Svelte ile pixel perfect, responsive arayüzlere dönüştürdüm.",
+                "Node.js / Express ile REST API geliştirme ve entegrasyonlarında görev aldım.",
+                "CookieSuit ve CookieConsent ürünlerinin frontend geliştirmesinde çalıştım.",
+                "Müşteri toplantılarına katılıp alınan kararları tasarım ve yazılım ekiplerine aktardım; "
+                "ekiplerin projelerdeki ilerleyişini takip ettim.",
+                "Yeni başlayan junior geliştiricilerin projelere dahil olma sürecini koordine ettim.",
             ],
         },
         {
@@ -184,6 +188,7 @@ EN = {
             "dates": "2023 – Present",
             "bullets": [
                 "Joined as Frontend Developer and was promoted to Senior Frontend Developer and team lead.",
+                "Learned WordPress, TypeScript, technical SEO, data layer and web performance at Pine-up and apply them in client projects.",
                 "Plan incoming projects, assign them to developers and own the software side end to end "
                 "(technical decisions, development, delivery).",
                 "Build responsive, SEO-friendly corporate and campaign websites with React, TypeScript and WordPress.",
@@ -198,16 +203,19 @@ EN = {
             "bullets": ["Delivered front-end work on the agency's client projects before joining full time."],
         },
         {
-            "title": "Full-Stack Developer & Project Manager Assistant",
+            "title": "Full-Stack Developer (Junior → Mid-Level) & Assistant Project Manager",
             "company": "Gülenayva Interactive Media Agency", "place": "Istanbul",
             "dates": "2020 – 2022",
             "bullets": [
-                "Built pixel-perfect, responsive interfaces with React and Svelte.",
-                "Wrote REST APIs with Express and integrated them into front-end applications.",
-                "Developed the front-end of the CookieSuit and CookieConsent products.",
-                "Attended client meetings and translated requirements for the design and development teams.",
-                "Tracked the daily workflow of a 25-person team, reviewed completed work and trained "
-                "newly joined junior developers.",
+                "Started as a Junior Full-Stack Developer; learned JavaScript, HTML, CSS, React, Svelte "
+                "and Node.js here and used them on real projects.",
+                "Grew to mid-level and, in the same period, moved into management as Assistant Project Manager.",
+                "Turned designs into pixel-perfect, responsive interfaces with React and Svelte.",
+                "Worked on REST API development and integrations with Node.js / Express.",
+                "Worked on the front-end of the CookieSuit and CookieConsent products.",
+                "Attended client meetings, relayed decisions to the design and development teams and "
+                "tracked the teams' progress on projects.",
+                "Coordinated onboarding of newly joined junior developers onto projects.",
             ],
         },
         {
