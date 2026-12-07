@@ -63,12 +63,6 @@ TR = {
             ],
         },
         {
-            "title": "Freelance Frontend Developer",
-            "place": "Pine-up Reklam Ajansı",
-            "period": "2022 – 2023",
-            "items": ["Kadroya geçmeden önce ajansın projelerinde freelance frontend geliştirme."],
-        },
-        {
             "title": "Full-Stack Developer (Junior → Mid) & Proje Müdür Yardımcısı",
             "place": "Gülenayva İnteraktif Medya Ajansı",
             "period": "2020 – 2022",
@@ -82,11 +76,17 @@ TR = {
             ],
         },
         {
+            "title": "Satış Danışmanı",
+            "place": "Skechers (Olka Grup)",
+            "period": "2018 – 2020",
+            "items": ["Satış, müşteri ilişkileri ve günlük mağaza operasyonları."],
+        },
+        {
             "title": "Mağaza Müdürü",
-            "place": "Perakende Sektörü",
-            "period": "2009 – 2020",
-            "items": ["11 yıl perakende deneyimi; mağaza müdürü olarak mağaza ekibinin ve "
-                      "günlük operasyonun yönetimi."],
+            "place": "Camper (Santanyi Ayakkabı)",
+            "period": "2009 – 2018",
+            "items": ["Mağaza ekibinin ve günlük operasyonun yönetimi; personel yönlendirme ve "
+                      "müşteri ilişkileri."],
         },
     ],
     "education": [
@@ -162,12 +162,6 @@ EN = {
             ],
         },
         {
-            "title": "Freelance Frontend Developer",
-            "place": "Pine-up Advertising Agency",
-            "period": "2022 – 2023",
-            "items": ["Front-end development on the agency's projects before joining full time."],
-        },
-        {
             "title": "Full-Stack Developer (Junior → Mid) & Assistant Project Manager",
             "place": "Gülenayva Interactive Media Agency",
             "period": "2020 – 2022",
@@ -181,10 +175,16 @@ EN = {
             ],
         },
         {
+            "title": "Sales Consultant",
+            "place": "Skechers (Olka Group)",
+            "period": "2018 – 2020",
+            "items": ["Sales, customer relations and daily store operations."],
+        },
+        {
             "title": "Store Manager",
-            "place": "Retail",
-            "period": "2009 – 2020",
-            "items": ["11 years in retail; as store manager, led the store team and daily operations."],
+            "place": "Camper (Santanyi Ayakkabı)",
+            "period": "2009 – 2018",
+            "items": ["Led the store team and daily operations; staff coaching and customer relations."],
         },
     ],
     "education": [

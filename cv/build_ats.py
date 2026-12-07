@@ -73,12 +73,6 @@ TR = {
             ],
         },
         {
-            "title": "Freelance Frontend Developer",
-            "company": "Pine-up Reklam Ajansı", "place": "İstanbul",
-            "dates": "2022 – 2023",
-            "bullets": ["Kadroya geçmeden önce ajansın müşteri projelerinde frontend geliştirme yaptım."],
-        },
-        {
             "title": "Full-Stack Developer (Junior → Mid-Level) & Proje Müdür Yardımcısı",
             "company": "Gülenayva İnteraktif Medya Ajansı", "place": "İstanbul",
             "dates": "2020 – 2022",
@@ -95,11 +89,19 @@ TR = {
             ],
         },
         {
-            "title": "Mağaza Müdürü",
-            "company": "Perakende Sektörü", "place": "İstanbul",
-            "dates": "2009 – 2020",
+            "title": "Satış Danışmanı",
+            "company": "Skechers (Olka Grup)", "place": "İstanbul",
+            "dates": "2018 – 2020",
             "bullets": [
-                "11 yıl perakende deneyimi; mağaza müdürü olarak mağaza ekibini ve günlük operasyonu yönettim.",
+                "Mağazada satış, müşteri ilişkileri ve günlük mağaza operasyonlarında görev aldım.",
+            ],
+        },
+        {
+            "title": "Mağaza Müdürü",
+            "company": "Camper (Santanyi Ayakkabı)", "place": "İstanbul",
+            "dates": "2009 – 2018",
+            "bullets": [
+                "Mağaza ekibini ve günlük operasyonu yönettim.",
                 "Ekip yönetimi, personel yönlendirme ve müşteri ilişkileri deneyimi kazandım.",
             ],
         },
@@ -197,12 +199,6 @@ EN = {
             ],
         },
         {
-            "title": "Freelance Frontend Developer",
-            "company": "Pine-up Advertising Agency", "place": "Istanbul",
-            "dates": "2022 – 2023",
-            "bullets": ["Delivered front-end work on the agency's client projects before joining full time."],
-        },
-        {
             "title": "Full-Stack Developer (Junior → Mid-Level) & Assistant Project Manager",
             "company": "Gülenayva Interactive Media Agency", "place": "Istanbul",
             "dates": "2020 – 2022",
@@ -219,11 +215,19 @@ EN = {
             ],
         },
         {
-            "title": "Store Manager",
-            "company": "Retail", "place": "Istanbul",
-            "dates": "2009 – 2020",
+            "title": "Sales Consultant",
+            "company": "Skechers (Olka Group)", "place": "Istanbul",
+            "dates": "2018 – 2020",
             "bullets": [
-                "11 years in retail; as store manager, led the store team and daily operations.",
+                "Worked on sales, customer relations and daily store operations.",
+            ],
+        },
+        {
+            "title": "Store Manager",
+            "company": "Camper (Santanyi Ayakkabı)", "place": "Istanbul",
+            "dates": "2009 – 2018",
+            "bullets": [
+                "Led the store team and daily operations.",
                 "Built experience in team management, staff coaching and customer relations.",
             ],
         },

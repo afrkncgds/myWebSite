@@ -41,22 +41,22 @@ export const EXPERIENCE: TimelineItem[] = [
         desc: "Frontend Developer olarak başlayıp senior seviyeye geçtim; takım lideri olarak yönetimdeyim. Ekibe gelen projeleri dağıtıyor ve yazılım tarafının tamamından sorumluyum. WordPress, TypeScript, teknik SEO ve web performansını burada öğrendim; React ve WordPress projeleri, Node.js servisleri ve API entegrasyonları geliştiriyorum.",
     },
     {
-        period: "2022 – 2023",
-        title: "Freelance Frontend Developer",
-        place: "Pine-up Reklam Ajansı",
-        desc: "Kadroya geçmeden önce ajansın projelerinde freelance olarak frontend geliştirme.",
-    },
-    {
         period: "2020 – 2022",
         title: "Full-Stack Developer (Junior → Mid-Level) & Proje Müdür Yardımcısı",
         place: "Gülenayva İnteraktif Medya Ajansı",
         desc: "Junior olarak başladım; JavaScript, HTML, CSS, React, Svelte ve Node.js'i burada öğrendim. Mid-level seviyeye yükseldim ve aynı dönemde Proje Müdür Yardımcısı olarak yönetime geçtim: müşteri kararlarını ekiplere aktarma, ilerleyiş takibi ve yeni junior'ların projelere katılımının koordinasyonu.",
     },
     {
-        period: "2009 – 2020",
+        period: "2018 – 2020",
+        title: "Satış Danışmanı",
+        place: "Skechers (Olka Grup)",
+        desc: "Satış, müşteri ilişkileri ve günlük mağaza operasyonları.",
+    },
+    {
+        period: "2009 – 2018",
         title: "Mağaza Müdürü",
-        place: "Perakende Sektörü",
-        desc: "11 yıl perakende deneyimi; mağaza müdürü olarak ekip ve günlük mağaza operasyonunun yönetimi. Yazılıma geçişten önceki liderlik ve müşteri iletişimi temelim.",
+        place: "Camper (Santanyi Ayakkabı)",
+        desc: "Mağaza ekibinin ve günlük operasyonun yönetimi. Yazılıma geçişten önceki liderlik ve müşteri iletişimi temelim.",
     },
 ];
 
